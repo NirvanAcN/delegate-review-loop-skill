@@ -68,10 +68,10 @@ Codex maintains control of the loop:
 
 ## Validation
 
-Validate the skill with the official skill creator validator:
+Validate the skill with the official skill creator validator (bundled with Codex's skill-creator skill):
 
 ```bash
-python3 /Users/mahaomeng/.codex/skills/.system/skill-creator/scripts/quick_validate.py /path/to/this/directory/delegate-review-loop
+python3 /path/to/skill-creator/scripts/quick_validate.py ./delegate-review-loop
 ```
 
 If the validator environment lacks `PyYAML`, install or expose that dependency outside this repository.
