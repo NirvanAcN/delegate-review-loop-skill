@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delegate Review Loop"
+  short_description: "Delegate work to another agent, then review"
+  default_prompt: "Use $delegate-review-loop to have mimo do the implementation while Codex reviews and iterates."

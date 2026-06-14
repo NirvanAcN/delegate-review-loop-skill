@@ -1,0 +1,4 @@
+.DS_Store
+.codex-local/
+*.pyc
+__pycache__/
